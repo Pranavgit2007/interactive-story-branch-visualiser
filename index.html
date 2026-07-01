@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAG Cycle Visualizer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Import vis-network graph library -->
+    <script type="text/javascript" src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+</head>
+<body>
+    <div class="header">
+        <h2>DAG Topology Builder & Cycle Detector</h2>
+        <p>Use the tools below to build an Adjacency List. The DFS algorithm will block any edge that creates a cycle.</p>
+    </div>
+    
+    <div class="toolbar">
+        <button id="add-node-btn">Add Event Node</button>
+        <button id="add-edge-btn">Connect Nodes</button>
+        <button id="delete-btn">Delete Selected</button>
+        <span id="log-msg"></span>
+    </div>
+
+    <!-- The canvas where the graph renders -->
+    <div id="graph-container"></div>
+
+    <script src="js/graph.js"></script>
+</body>
+</html>
